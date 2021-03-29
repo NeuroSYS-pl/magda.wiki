@@ -7,7 +7,7 @@ Config is a YAML file that enables the definition of a pipeline. It accepts some
 Having a configuration file in YAML, pipeline creation is as simple as:
 
 ```python
-pipeline = ConfigReader.read(config_file_path, ModuleFactory)
+pipeline = ConfigReader.read(yaml_config: str, module_factory: Type[ModuleFactory])
 ```
 
 The `read` method requires `ModuleFactory` in order to map previously registered module types to Python classes. It returns `BasePipeline.Runtime` instance (already built `BasePipeline`) ready to `run` or `process`.
