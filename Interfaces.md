@@ -188,7 +188,7 @@ class CoffeeMachineDispenser(Module.Runtime):
         )
 
 @register('mug')
-@accept(QueryBody)
+@accept(Liquid)
 @finalize
 class Mug(Module.Runtime):
     def run(self, data, *args, **kwargs):
